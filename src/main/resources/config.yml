@@ -1,0 +1,13 @@
+# FoliaShop — configuration
+# Dynamic pricing: prices move with stock scarcity (see DynamicPricing).
+# Set enabled: false for fixed prices.
+dynamic-pricing:
+  enabled: true
+  # Maximum price swing from base price (0.25 = prices move +/-25%).
+  max-swing: 0.25
+
+# Metrics (bStats). Register your plugin at https://bstats.org to get an id,
+# then set enabled: true and paste the id below. Default: off.
+metrics:
+  enabled: false
+  bstats-plugin-id: 0

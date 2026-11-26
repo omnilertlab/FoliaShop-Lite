@@ -1,0 +1,41 @@
+name: FoliaShopLite
+version: '1.0.0'
+main: com.studio.foliashop.FoliaShopPlugin
+api-version: '1.21'
+folia-supported: true
+description: FoliaShop Lite — free Folia-native GUI shop (2 shops, no dynamic pricing, no importer).
+author: Game-Server Software Studio
+website: https://modrinth.com/plugin/foliashop-lite
+# NOTE: shipped as a Bukkit plugin (plugin.yml), NOT paper-plugin.yml.
+# Paper 26.x isolates Paper-plugin classloaders, so a Paper plugin cannot
+# see Vault's API classes at all (NoClassDefFoundError for
+# net.milkbowl.vault.economy.Economy, even with depend: [Vault]).
+# The legacy Bukkit loader shares classes across Bukkit plugins, which is
+# how every economy plugin has accessed the Vault API for a decade.
+# folia-supported is still honoured by Paper/Folia from plugin.yml.
+# Vault OR VaultUnlocked — either economy bridge works (both name themselves
+# "Vault"). The plugin disables itself with a clear message if no Economy
+# provider is registered.
+depend: [Vault]
+# Runtime libraries, downloaded by Paper's native library loader (isolated per
+# plugin — zero classpath collisions, and the jar stays lightweight).
+libraries:
+  - org.xerial:sqlite-jdbc:3.54.1.0
+  - org.bstats:bstats-bukkit:3.2.1
+  - org.bstats:bstats-base:3.2.1
+commands:
+  shop:
+    description: Open a shop
+    usage: /shop [shop]
+    permission: foliashop.use
+  shopadmin:
+    description: FoliaShop admin commands
+    usage: /shopadmin <reload|check [path]|import [path]>
+    permission: foliashop.admin
+permissions:
+  foliashop.use:
+    description: Open shops
+    default: true
+  foliashop.admin:
+    description: Reload config and import ShopGUI+ shops
+    default: op

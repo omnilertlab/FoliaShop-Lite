@@ -1,0 +1,60 @@
+# FoliaShop — shops
+# Each shop has a title and items keyed by GUI slot (0-53).
+#   material:   Bukkit material name (e.g. DIAMOND, OAK_LOG)
+#   buy-price:  price a player pays per item (0 = not buyable)
+#   sell-price: price a player receives per item (0 = not sellable)
+#   max-stock:  -1 = unlimited; otherwise the shop stocks up to this many
+#               (selling to the shop restocks it; buying depletes it)
+#   permission: optional extra permission to buy/sell this item
+shops:
+  blocks:
+    title: 'Block Shop'
+    items:
+      '10':
+        material: STONE
+        buy-price: 2.0
+        sell-price: 1.0
+        max-stock: -1
+      '11':
+        material: COBBLESTONE
+        buy-price: 2.0
+        sell-price: 1.0
+        max-stock: -1
+      '12':
+        material: OAK_LOG
+        buy-price: 8.0
+        sell-price: 4.0
+        max-stock: 512
+      '13':
+        material: IRON_INGOT
+        buy-price: 24.0
+        sell-price: 12.0
+        max-stock: 256
+      '14':
+        material: DIAMOND
+        buy-price: 120.0
+        sell-price: 60.0
+        max-stock: 64
+      '15':
+        material: BREAD
+        buy-price: 6.0
+        sell-price: 3.0
+        max-stock: -1
+  food:
+    title: 'Food Market'
+    items:
+      '10':
+        material: COOKED_BEEF
+        buy-price: 10.0
+        sell-price: 5.0
+        max-stock: 256
+      '11':
+        material: GOLDEN_CARROT
+        buy-price: 16.0
+        sell-price: 8.0
+        max-stock: 128
+      '12':
+        material: APPLE
+        buy-price: 4.0
+        sell-price: 2.0
+        max-stock: -1
