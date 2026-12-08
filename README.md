@@ -75,6 +75,8 @@ Requires JDK 25 and JDK 21 (Temurin or any distribution). `build.sh` finds them 
 
 ## Upgrade to FoliaShop Pro — $14.99
 
+**[Buy FoliaShop Pro ($14.99)](https://buy.polar.sh/polar_cl_IKNWNH8uyzQWC1gkJqlFKX6W0hdlRssLepmtq3gQqKs)** — instant download, no waiting on marketplace review. Also on the storefront: [games.omnilert.tech](https://games.omnilert.tech/).
+
 - **BuiltByBit:** https://builtbybit.com/resources/foliashop *(URL goes live with the paid listing)*
 - **Voxel Shop:** https://voxel.shop/foliashop *(URL goes live with the paid listing)*
 
